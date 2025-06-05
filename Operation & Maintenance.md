@@ -1,15 +1,13 @@
 # Operation & Maintenance
 
-## 🚲 Daily Operation
+## Operation
+- Use like a standard tricycle.
+- Optional electric assist via throttle or pedal-assist.
 
-- Check tire pressure and brakes before use
-- Keep cargo within rated weight limit (~150 kg)
+## Safety
+- Check brakes regularly.
+- Do not overload beyond 120kg cargo.
 
-## 🧰 Regular Maintenance
-
-| Task               | Frequency | Tool        |
-|--------------------|-----------|-------------|
-| Lubricate chain     | Weekly    | Chain oil   |
-| Tighten bolts       | Monthly   | Spanner     |
-| Inspect brakes      | Weekly    | Visual test |
-| Battery check       | Monthly   | Multimeter  |
+## Maintenance
+- Grease chain monthly.
+- Check welds and bolts every 3 months.

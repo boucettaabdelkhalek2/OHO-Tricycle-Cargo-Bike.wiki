@@ -1,16 +1,10 @@
 # License & Usage Terms
 
-This project is licensed under the **CERN-OHL-S v2**.
+This project is licensed under the **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**.
 
-## ✔️ You Are Free To:
+## Summary
+- ✅ You can use, modify, and distribute.
+- ✅ Commercial use allowed with attribution.
+- ❗ You must share modifications under same license.
 
-- Copy and modify the design
-- Build and sell copies
-- Share improvements
-
-## 🔒 You Must:
-
-- Release source files for any changes
-- Include this same license in your version
-
-For full terms, read the [CERN-OHL-S v2 License](https://ohwr.org/project/cernohl/wikis/home)
+See full license at [creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)
